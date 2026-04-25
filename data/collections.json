@@ -1,0 +1,196 @@
+{
+  "_meta": {
+    "description": "CS2 skin collection membership and rarity data. Required for trade-up contract math.",
+    "source": "Community-maintained. Update when new CS2 cases/collections are released.",
+    "last_updated": "2024-01"
+  },
+  "AK-47 | Fire Serpent (Factory New)": {
+    "collection": "The Bravo Collection",
+    "rarity": "covert",
+    "weapon": "AK-47",
+    "skin": "Fire Serpent",
+    "condition": "FN",
+    "min_float": 0.00,
+    "max_float": 0.30
+  },
+  "AK-47 | Fire Serpent (Minimal Wear)": {
+    "collection": "The Bravo Collection",
+    "rarity": "covert",
+    "weapon": "AK-47",
+    "skin": "Fire Serpent",
+    "condition": "MW",
+    "min_float": 0.00,
+    "max_float": 0.30
+  },
+  "AK-47 | Fire Serpent (Field-Tested)": {
+    "collection": "The Bravo Collection",
+    "rarity": "covert",
+    "weapon": "AK-47",
+    "skin": "Fire Serpent",
+    "condition": "FT",
+    "min_float": 0.00,
+    "max_float": 0.30
+  },
+  "M4A1-S | Bright Water (Factory New)": {
+    "collection": "The Bravo Collection",
+    "rarity": "classified",
+    "weapon": "M4A1-S",
+    "skin": "Bright Water",
+    "condition": "FN",
+    "min_float": 0.00,
+    "max_float": 0.55
+  },
+  "M4A1-S | Bright Water (Minimal Wear)": {
+    "collection": "The Bravo Collection",
+    "rarity": "classified",
+    "weapon": "M4A1-S",
+    "skin": "Bright Water",
+    "condition": "MW",
+    "min_float": 0.00,
+    "max_float": 0.55
+  },
+  "M4A1-S | Bright Water (Field-Tested)": {
+    "collection": "The Bravo Collection",
+    "rarity": "classified",
+    "weapon": "M4A1-S",
+    "skin": "Bright Water",
+    "condition": "FT",
+    "min_float": 0.00,
+    "max_float": 0.55
+  },
+  "AWP | Asiimov (Factory New)": {
+    "collection": "The Breakout Collection",
+    "rarity": "covert",
+    "weapon": "AWP",
+    "skin": "Asiimov",
+    "condition": "FN",
+    "min_float": 0.18,
+    "max_float": 1.00
+  },
+  "AWP | Asiimov (Field-Tested)": {
+    "collection": "The Breakout Collection",
+    "rarity": "covert",
+    "weapon": "AWP",
+    "skin": "Asiimov",
+    "condition": "FT",
+    "min_float": 0.18,
+    "max_float": 1.00
+  },
+  "AWP | Asiimov (Well-Worn)": {
+    "collection": "The Breakout Collection",
+    "rarity": "covert",
+    "weapon": "AWP",
+    "skin": "Asiimov",
+    "condition": "WW",
+    "min_float": 0.18,
+    "max_float": 1.00
+  },
+  "AWP | Asiimov (Battle-Scarred)": {
+    "collection": "The Breakout Collection",
+    "rarity": "covert",
+    "weapon": "AWP",
+    "skin": "Asiimov",
+    "condition": "BS",
+    "min_float": 0.18,
+    "max_float": 1.00
+  },
+  "M4A4 | Asiimov (Factory New)": {
+    "collection": "The Breakout Collection",
+    "rarity": "classified",
+    "weapon": "M4A4",
+    "skin": "Asiimov",
+    "condition": "FN",
+    "min_float": 0.10,
+    "max_float": 0.70
+  },
+  "M4A4 | Asiimov (Minimal Wear)": {
+    "collection": "The Breakout Collection",
+    "rarity": "classified",
+    "weapon": "M4A4",
+    "skin": "Asiimov",
+    "condition": "MW",
+    "min_float": 0.10,
+    "max_float": 0.70
+  },
+  "M4A4 | Asiimov (Field-Tested)": {
+    "collection": "The Breakout Collection",
+    "rarity": "classified",
+    "weapon": "M4A4",
+    "skin": "Asiimov",
+    "condition": "FT",
+    "min_float": 0.10,
+    "max_float": 0.70
+  },
+  "AK-47 | Redline (Factory New)": {
+    "collection": "The Phoenix Collection",
+    "rarity": "classified",
+    "weapon": "AK-47",
+    "skin": "Redline",
+    "condition": "FN",
+    "min_float": 0.10,
+    "max_float": 0.70
+  },
+  "AK-47 | Redline (Minimal Wear)": {
+    "collection": "The Phoenix Collection",
+    "rarity": "classified",
+    "weapon": "AK-47",
+    "skin": "Redline",
+    "condition": "MW",
+    "min_float": 0.10,
+    "max_float": 0.70
+  },
+  "AK-47 | Redline (Field-Tested)": {
+    "collection": "The Phoenix Collection",
+    "rarity": "classified",
+    "weapon": "AK-47",
+    "skin": "Redline",
+    "condition": "FT",
+    "min_float": 0.10,
+    "max_float": 0.70
+  },
+  "AWP | Redline (Factory New)": {
+    "collection": "The Phoenix Collection",
+    "rarity": "classified",
+    "weapon": "AWP",
+    "skin": "Redline",
+    "condition": "FN",
+    "min_float": 0.10,
+    "max_float": 0.70
+  },
+  "AWP | Redline (Minimal Wear)": {
+    "collection": "The Phoenix Collection",
+    "rarity": "classified",
+    "weapon": "AWP",
+    "skin": "Redline",
+    "condition": "MW",
+    "min_float": 0.10,
+    "max_float": 0.70
+  },
+  "AWP | Redline (Field-Tested)": {
+    "collection": "The Phoenix Collection",
+    "rarity": "classified",
+    "weapon": "AWP",
+    "skin": "Redline",
+    "condition": "FT",
+    "min_float": 0.10,
+    "max_float": 0.70
+  },
+  "M9 Bayonet | Doppler (Factory New)": {
+    "collection": "Knife",
+    "rarity": "covert",
+    "weapon": "M9 Bayonet",
+    "skin": "Doppler",
+    "condition": "FN",
+    "min_float": 0.00,
+    "max_float": 0.08
+  },
+  "Karambit | Doppler (Factory New)": {
+    "collection": "Knife",
+    "rarity": "covert",
+    "weapon": "Karambit",
+    "skin": "Doppler",
+    "condition": "FN",
+    "min_float": 0.00,
+    "max_float": 0.08
+  }
+}
